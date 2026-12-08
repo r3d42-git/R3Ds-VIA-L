@@ -8,11 +8,11 @@
 
 VIA-L loads the **online versions** of all four tools and adds a local WebHID device chooser. An internet connection is required. VIA-L is an independent project and is not affiliated with any of the four original projects.
 
-VIA-L 0.2.8 updates the runtime to Electron 45.5.0 with Chromium 156.0.8078.109.
+VIA-L 0.2.9 updates the runtime to Electron 45.6.1 with Chromium 156.0.8078.129.
 
 With VIA-L 0.2.7, Wootility needed two connection attempts in the test environment.
 
-**Downloads for version 0.2.8** · [Apple Silicon (arm64)](https://github.com/r3d42-git/R3Ds-VIA-L/releases/download/v0.2.8/VIA-L-0.2.8-macOS-arm64.zip) · [Intel (x64)](https://github.com/r3d42-git/R3Ds-VIA-L/releases/download/v0.2.8/VIA-L-0.2.8-macOS-x64.zip) · macOS 13 or later · Developer ID signed and notarized by Apple.
+**Downloads for version 0.2.9** · [Apple Silicon (arm64)](https://github.com/r3d42-git/R3Ds-VIA-L/releases/download/v0.2.9/VIA-L-0.2.9-macOS-arm64.zip) · [Intel (x64)](https://github.com/r3d42-git/R3Ds-VIA-L/releases/download/v0.2.9/VIA-L-0.2.9-macOS-x64.zip) · macOS 13 or later · Developer ID signed and notarized by Apple.
 
 Check ** → About This Mac**: choose Apple Silicon for an Apple chip, or Intel for an Intel processor. Both ZIPs contain the same app built for the respective processor.
 
