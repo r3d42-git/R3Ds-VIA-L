@@ -28,10 +28,10 @@
   },
   "devDependencies": {
     "@electron/packager": "20.3.1",
-    "@playwright/test": "1.65.2",
-    "@types/node": "26.6.11",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
     "electron": "45.6.1",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "displayName": "R3Ds VIA-L"
 }
